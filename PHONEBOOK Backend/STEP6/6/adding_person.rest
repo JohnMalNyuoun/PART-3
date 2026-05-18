@@ -1,0 +1,20 @@
+POST http://localhost:3001/api/persons
+Content-Type: application/json
+
+
+{
+    "name": "John Doe",
+    "number": "123-456-7890"
+},
+{
+    "name": "Jane Smith",
+    "number": "987-654-3210"
+},
+{
+    "name":"Arto Hellas",
+    "number":"040-123456"
+},
+{
+    "name":"Ada Lovelace",
+    "number":"39-44-5323523"
+}
